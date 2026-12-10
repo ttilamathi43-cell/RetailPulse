@@ -59,4 +59,4 @@ Try the RetailPulse dashboard here:
 [Open RetailPulse](https://retailpulse-ci8yuc7y6hewit4o59tssp.streamlit.app/)
 
 ## Developed By
-Mathi – Information Technology Student
+Ilamathi – Information Technology Student

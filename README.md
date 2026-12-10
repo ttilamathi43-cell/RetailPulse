@@ -48,12 +48,15 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-
 ## 📊 Dataset
 The project includes a sample synthetic retail sales dataset for demonstration and forecasting.
 
 ## 🎯 Project Objective
 To analyze retail sales data, identify sales trends, evaluate forecasting performance, and estimate future sales using machine learning.
 
-## 👩‍💻 Developed By
+## 🌐 Live Demo
+Try the RetailPulse dashboard here:
+[Open RetailPulse](https://retailpulse-ci8yuc7y6hewit4o59tssp.streamlit.app/)
+
+## Developed By
 Mathi – Information Technology Student
